@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pu Yuan - Personal Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Pu Yuan</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 首页部分 -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Pu Yuan</h1>
+                <h2>Data Scientist & Quantitative Analyst</h2>
+                <p>Professional specializing in machine learning, deep learning, and quantitative analysis</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Contact Me</a>
+                    <a href="#experience" class="btn btn-secondary">View Experience</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我部分 -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I am a data scientist and quantitative analyst from the University of Toronto, specializing in machine learning, deep learning, and quantitative analysis. I have accumulated rich data science experience at renowned companies such as AGF Investments and Boston Consulting Group.</p>
+                    <p>My professional areas include:</p>
+                    <ul>
+                        <li>Machine Learning Model Development (LightGBM, XGBoost, LSTM)</li>
+                        <li>Recommendation Systems and Predictive Modeling</li>
+                        <li>Credit Risk Modeling and Customer Segmentation</li>
+                        <li>Quantitative Trading Strategy Development</li>
+                        <li>Data Pipeline Automation and Cloud Deployment</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 工作经验部分 -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">Professional Experience</h2>
+            
+            <div class="experience-item">
+                <div class="experience-header">
+                    <h3>Data Scientist Intern</h3>
+                    <span class="company">AGF Investments</span>
+                    <span class="date">Jan 2025 - Jun 2025</span>
+                    <span class="location">Toronto, ON</span>
+                </div>
+                <ul>
+                    <li>Built a Gradient Boosting (LightGBM/XGBoost) model to identify key drivers of high-value supporters, using SHAP for interpretability and uncovering region-specific sales activity preferences</li>
+                    <li>Developed an LSTM-based recommendation system in PyTorch to forecast advisor fund purchases, integrating regime model signals from collaboration with the Quantitative Research team to enhance economic cycle awareness and predictive robustness; achieved 2× improvement in top-5 recommendation precision over the prior rule-based system</li>
+                    <li>Automated the full ELT pipeline using Airflow, Salesforce API, and PySpark, exporting results to CSV and updating Tableau dashboards monthly for real-time sales decision support</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <div class="experience-header">
+                    <h3>Data Scientist Intern</h3>
+                    <span class="company">Boston Consulting Group</span>
+                    <span class="date">Jul 2023 - Sept 2023</span>
+                    <span class="location">Shanghai, China</span>
+                </div>
+                <ul>
+                    <li>Developed a machine learning-based recommender system for a credit card sales company to prioritize outbound sales calls, reducing inefficiencies from randomized cold calling and increasing conversion rates</li>
+                    <li>Utilized SQL to clean and preprocess customer data, selecting relevant features and handling missing values to ensure data quality for downstream predictive modeling and recommendation algorithms</li>
+                    <li>Performed advanced feature engineering by generating interaction terms between key customer attributes and creating polynomial features to capture non-linear relationships, enhancing the predictive power of the model and improving the quality of input variables</li>
+                    <li>Developed a logistic regression model in Python to predict successful sales calls, improving performance using Elastic Net regularization, and boosting model accuracy from 0.72 to 0.81 through hyperparameter tuning and cross-validation</li>
+                    <li>Conducted A/B testing to measure the effectiveness of different sales strategies on conversion rates, providing data-driven insights that helped optimize campaign performance and increase overall sales success</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <div class="experience-header">
+                    <h3>Credit Analyst Intern</h3>
+                    <span class="company">Yanc Data Consulting Firm</span>
+                    <span class="date">May 2022 - Jul 2022</span>
+                    <span class="location">Toronto, ON</span>
+                </div>
+                <ul>
+                    <li>Partnered with a P2P lending provider to determine the most relevant e-commerce data for enhancing their credit risk model, particularly in improving Probability of Default (PD) predictions</li>
+                    <li>Utilized clustering techniques to segment consumers into distinct groups based on shared characteristics, then applied a gradient-boosted tree model to predict outcomes and conduct A/B testing across these segments, evaluating the expected loss and return for various consumer credit report datasets</li>
+                    <li>Adjusted risk thresholds for each dataset and segment to maximize expected profits while maintaining compliance with credit risk management standards</li>
+                    <li>Delivered actionable insights to improve credit decision-making processes, resulting in a 12% increase in revenue</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <div class="experience-header">
+                    <h3>Quantitative Analyst Assistant</h3>
+                    <span class="company">Citibank</span>
+                    <span class="date">Oct 2023 - Feb 2024</span>
+                    <span class="location">Hong Kong, China</span>
+                </div>
+                <ul>
+                    <li>Conducted alpha research and factor discovery by applying unsupervised learning techniques (e.g., clustering, PCA, autoencoders) to identify new and predictive features for equity trading strategies</li>
+                    <li>Developed and executed rigorous backtesting and forward testing frameworks using vectorized and event-driven techniques to evaluate strategy performance across different market conditions</li>
+                    <li>Developed and deployed Python-based software solutions on AWS, implementing scalable applications for real-time data processing and analysis</li>
+                    <li>Integrated Machine Learning & Deep Learning models with live data streams, automating decision-making and execution for trading strategies on cloud infrastructure</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 教育背景部分 -->
+    <section id="education" class="education">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            
+            <div class="education-item">
+                <div class="education-header">
+                    <h3>University of Toronto, Rotman School of Management</h3>
+                    <span class="degree">Master of Management Analytics</span>
+                    <span class="date">Aug 2024 - Jun 2025</span>
+                    <span class="location">Toronto, ON</span>
+                </div>
+                <ul>
+                    <li>Awards: University of Toronto Scholar ($10,000)</li>
+                </ul>
+            </div>
+
+            <div class="education-item">
+                <div class="education-header">
+                    <h3>University of Toronto</h3>
+                    <span class="degree">Honours Bachelor of Science with High Distinction, Economics & Statistics Major</span>
+                    <span class="date">Sept 2021 - Jun 2024</span>
+                    <span class="location">Toronto, ON</span>
+                </div>
+                <ul>
+                    <li>GPA: 3.76/4.0</li>
+                    <li>Awards: Financial Planning Competition, Morgan Stanley Wealth Management (2nd/100); Global Social Entrepreneurship Competition (1st/300)</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 技能部分 -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Programming Languages & Tools</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">R</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">AWS</span>
+                        <span class="skill-tag">PySpark</span>
+                        <span class="skill-tag">Airflow</span>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3>Data Visualization & Analytics</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Tableau</span>
+                        <span class="skill-tag">Power BI</span>
+                        <span class="skill-tag">Excel</span>
+                        <span class="skill-tag">Salesforce</span>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3>Machine Learning & Deep Learning</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">LightGBM</span>
+                        <span class="skill-tag">XGBoost</span>
+                        <span class="skill-tag">LSTM</span>
+                        <span class="skill-tag">Clustering</span>
+                        <span class="skill-tag">Recommender Systems</span>
+                        <span class="skill-tag">Time Series Forecasting</span>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3>Finance & Quantitative Analysis</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Credit Risk Modeling</span>
+                        <span class="skill-tag">VaR Calculations</span>
+                        <span class="skill-tag">Derivatives</span>
+                        <span class="skill-tag">Equity Markets</span>
+                        <span class="skill-tag">A/B Testing</span>
+                        <span class="skill-tag">Stress Testing</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我部分 -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Me</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Toronto, ON</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+1 (416)-859-8134</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>Pu_Yuan123@outlook.com</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-linkedin"></i>
+                    <span>LinkedIn</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Pu Yuan. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 
